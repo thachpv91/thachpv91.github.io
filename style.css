@@ -28,6 +28,10 @@ h1{margin:0;color:var(--red);font:bold 38px/1.15 Georgia,serif}
 .about h1{margin:0 0 16px}
 .about p{margin:0;max-width:42em}
 .about p+p{margin-top:8px}
+.about .contact{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:16px}
+.linkedin{display:inline-flex;align-items:center;gap:9px;padding:9px 16px;border:1px solid #cfc8b8;border-radius:10px;background:#fffefa;color:#302c25;font-weight:bold;text-decoration:none}
+.linkedin svg{width:20px;height:20px;color:#0a66c2}
+.linkedin:hover{border-color:#0a66c2;color:#0a66c2}
 .about dl{margin:20px 0;max-width:46em}
 .about dl div{display:grid;grid-template-columns:7em 1fr;gap:0 16px;padding:12px 0;border-top:1px solid var(--line)}
 .about dl div:last-child{border-bottom:1px solid var(--line)}
