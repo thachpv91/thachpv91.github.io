@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sử Việt · Phan Văn Thạch (English)</title>
+<meta name="description" content="Sử Việt: explore Vietnamese history on an interactive timeline, side by side with world history.">
+<link rel="canonical" href="https://thachpv91.github.io/en/">
+<link rel="alternate" hreflang="vi" href="https://thachpv91.github.io/">
+<link rel="alternate" hreflang="en" href="https://thachpv91.github.io/en/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thachpv91.github.io/en/">
+<meta property="og:title" content="Sử Việt">
+<meta property="og:description" content="Explore Vietnamese history on an interactive timeline, side by side with world history.">
+<meta property="og:image" content="https://thachpv91.github.io/su-viet-chia-se.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css?v=d8b29b9a">
+</head>
+<body>
+<header>
+<p>Hi, I'm <a href="/en/contact/">ThachPV</a>. Here are a few projects I made as a hobby.</p>
+<div class="menu"><a href="/en/contact/">About me</a>
+<nav class="lang" aria-label="Language"><a href="/" lang="vi" hreflang="vi">Tiếng Việt</a><a href="/en/" lang="en" hreflang="en" aria-current="page">English</a></nav></div>
+</header>
+<main>
+<!-- Thêm sản phẩm mới: sửa cả trang này và /index.html. -->
+<a class="product" href="https://thachpv91.github.io/su-viet/">
+<div class="info">
+<img src="/icon.svg" alt="" width="60" height="60">
+<div>
+<h1>Sử Việt</h1>
+<p>I was pretty bad at history in school because I could never remember the dates 😅&nbsp; I also kept wondering: while the Trần dynasty was fighting the Mongols, what was Europe up to?</p>
+<p>So I made a timeline you can drag and zoom to explore and compare moments in history. I hope it helps students. The site is in Vietnamese.</p>
+</div>
+<span class="open">Open Sử Việt</span>
+</div>
+<picture>
+<source media="(max-width:700px)" srcset="/su-viet-nho.webp" width="1000" height="860">
+<img class="shot" src="/su-viet.webp" width="2000" height="1035" alt="Timelines of Vietnam and the world from 950 to 1550, with the 1288 Battle of Bạch Đằng selected">
+</picture>
+</a>
+<article class="product game">
+<a class="video" href="https://www.youtube.com/shorts/bhzhdUTHaj4" data-title="Một Đêm Đầu Đà game trailer">
+<img src="/video-game.webp" width="576" height="1024" alt="From the video: a woman floats in the night sky above a red silk cotton tree in bloom">
+<span class="play">Watch the video</span>
+</a>
+<div>
+<h2>Một Đêm Đầu Đà</h2>
+<p>Weekly reset coming up and still have tokens to burn? A friend handed me a git repo and asked me to help burn theirs. This is what came out 👻</p>
+<p>You play a monk spending the night in a village graveyard. The video is for illustration only; the actual game is still… just for fun 🤣</p>
+<p>Like it? Sponsor some tokens and I'll keep burning! The game is in Vietnamese.</p>
+<p class="links"><a class="open" href="https://dhutanga-practice.onrender.com/">Enter the graveyard</a><a href="https://github.com/thachpv91/Dhutanga_practice">Source code</a></p>
+</div>
+</article>
+</main>
+<footer>
+<a href="https://github.com/thachpv91">GitHub</a>
+<a href="https://github.com/thachpv91/su-viet/blob/main/CONTRIBUTING.md">Contribute</a>
+<a href="https://github.com/thachpv91/su-viet/blob/main/CREDITS.md">Image credits</a>
+</footer>
+<script>
+document.querySelector('.video').addEventListener('click',function(e){
+  if(e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();
+  var f=document.createElement('iframe');
+  f.className='video';f.title=this.dataset.title;
+  f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+  f.referrerPolicy='strict-origin-when-cross-origin';
+  f.src='https://www.youtube-nocookie.com/embed/bhzhdUTHaj4?autoplay=1&playsinline=1';
+  this.replaceWith(f);f.focus();
+});
+</script>
+</body>
+</html>
